@@ -19,41 +19,23 @@ Track bugs across multiple projects with module-level precision. Assign teams, m
 
 ## Screenshots
 
-<details>
-<summary><strong>Dashboard</strong> — 9 stat cards + 7 live charts</summary>
-<br>
-<img src="screenshots/dashboard.png" alt="Dashboard" width="100%">
-</details>
+**Dashboard** — 9 stat cards + 7 live charts
+![Dashboard](./screenshots/dashboard.png)
 
-<details>
-<summary><strong>Projects</strong> — List with color, lead, status toggle, inline actions</summary>
-<br>
-<img src="screenshots/projects.png" alt="Projects" width="100%">
-</details>
+**Projects** — List with color, lead, status toggle, inline actions
+![Projects](./screenshots/projects.png)
 
-<details>
-<summary><strong>Bugs</strong> — Paginated list with inline status/source editing</summary>
-<br>
-<img src="screenshots/bugs.png" alt="Bugs" width="100%">
-</details>
+**Bugs** — Paginated list with inline status/source editing
+![Bugs](./screenshots/bugs.png)
 
-<details>
-<summary><strong>Bug Activity Timeline</strong> — Full change history with timestamps</summary>
-<br>
-<img src="screenshots/bug activity.png" alt="Bug Activity Timeline" width="100%">
-</details>
+**Bug Activity Timeline** — Full change history with timestamps
+![Bug Activity Timeline](./screenshots/bug-activity.png)
 
-<details>
-<summary><strong>Assign Members</strong> — Dual-panel member assignment modal</summary>
-<br>
-<img src="screenshots/assign-members.png" alt="Assign Members" width="100%">
-</details>
+**Assign Members** — Dual-panel member assignment modal
+![Assign Members](./screenshots/assign-members.png)
 
-<details>
-<summary><strong>Project Analytics</strong> — Per-project charts and metrics</summary>
-<br>
-<img src="screenshots/project-level-analytics.png" alt="Project Analytics" width="100%">
-</details>
+**Project Analytics** — Per-project charts and metrics
+![Project Analytics](./screenshots/project-level-analytics.png)
 
 ---
 
